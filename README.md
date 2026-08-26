@@ -48,18 +48,16 @@ $$\sigma(z) = rac{1}{1 + e^{-z}}$$
 ### 2. Loss Function: Binary Cross-Entropy (Log Loss)
 Measures the performance of a classification model whose output is a probability value between 0 and 1:
 
-$$J(w, b) = -rac{1}{m} \sum_{i=1}^{m} \left[ y^{(i)} \log(\hat{y}^{(i)}) + (1 - y^{(i)}) \log(1 - \hat{y}^{(i)}) 
-ight]$$
+$$J(w, b) = -\frac{1}{m} \sum_{i=1}^{m} \left[ y^{(i)} \log(\hat{y}^{(i)}) + (1 - y^{(i)}) \log(1 - \hat{y}^{(i)}) \right]$$
 
 ### 3. Gradient Descent Updates
 At each iteration, weights $w$ and bias $b$ are updated in the direction of steepest descent:
 
-$$rac{\partial J}{\partial w} = rac{1}{m} X^T (\hat{y} - y)$$
+$$\frac{\partial J}{\partial w} = \frac{1}{m} X^T (\hat{y} - y)$$
 
-$$rac{\partial J}{\partial b} = rac{1}{m} \sum (\hat{y} - y)$$
+$$\frac{\partial J}{\partial b} = \frac{1}{m} \sum (\hat{y} - y)$$
 
-$$w := w - lpha rac{\partial J}{\partial w}, \quad b := b - lpha rac{\partial J}{\partial b}$$
-
+$$w := w - \alpha \frac{\partial J}{\partial w}, \quad b := b - \alpha \frac{\partial J}{\partial b}$$
 ---
 
 ## 📈 Benchmark & Results
